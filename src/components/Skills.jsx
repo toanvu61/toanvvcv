@@ -23,14 +23,14 @@ export default function Skills() {
         { name: 'C#', level: 95 },
         { name: 'ASP.NET Core', level: 90 },
         { name: '.NET Framework', level: 90 },
-        { name: 'Entity Framework', level: 85 }
+        { name: 'Entity Framework', level: 90 }
       ]
     },
     {
       title: 'Desktop',
       skills: [
         { name: 'WPF', level: 85 },
-        { name: 'WinForms', level: 80 },
+        { name: 'WinForms', level: 85 },
         { name: 'C++', level: 80 },
         { name: 'Qt C++', level: 75 }
       ]
@@ -38,7 +38,7 @@ export default function Skills() {
     {
       title: 'Frontend',
       skills: [
-        { name: 'ReactJS', level: 80 },
+        { name: 'ReactJS', level: 70 },
         { name: 'JavaScript', level: 85 },
         { name: 'HTML/CSS', level: 85 },
         { name: 'Bootstrap', level: 80 }
@@ -50,7 +50,7 @@ export default function Skills() {
         { name: 'SQL Server', level: 90 },
         { name: 'PostgreSQL', level: 85 },
         { name: 'MySQL', level: 80 },
-        { name: 'Oracle', level: 80 }
+        { name: 'Oracle', level: 85 }
       ]
     }
   ]
